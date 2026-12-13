@@ -1,0 +1,5 @@
+{
+  "version": "2.1.9",
+  "download_url": "https://github.com/bkara87/VidDownUPload/releases/download/v2.1.9/VidDownUPload_Setup_v2.1.9.exe",
+  "release_notes": "Sürüm 2.1.9: Çerçeve şablonu dikey/yatay offset yön eşleme düzeltmeleri, iki aşamalı süper karışım filigran buzlama ve FFmpeg otomatik kapak resmi üretimi."
+}
